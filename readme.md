@@ -34,8 +34,8 @@ NO
 -5
 3
 squaresum tests:
-12
-30
+25
+25
 2
 6
 
